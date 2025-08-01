@@ -1,0 +1,32 @@
+[
+  {
+    "name": "taran",
+    "email": "tarandeepk105@gmail.com",
+    "password": "Tarandeep123@"
+  },
+  {
+    "name": "harjeet",
+    "email": "harjeet123@gmail.com",
+    "password": "Harjeet_123"
+  },
+  {
+    "name": "newUser",
+    "email": "newuser123@gmail.com",
+    "password": "NEWuser12345@"
+  },
+  {
+    "name": "Angad",
+    "email": "singh123@gmail.com",
+    "password": "Angad123@"
+  },
+  {
+    "email": "hello123@gmail.com",
+    "password": "Hello123_",
+    "name": "hello"
+  },
+  {
+    "email": "Newuser123@gmail.com",
+    "password": "Newuser123@",
+    "name": "Newuser"
+  }
+]

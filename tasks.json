@@ -1,0 +1,42 @@
+{
+  "tarandeepk105@gmail.com": [
+    {
+      "id": "1754068847161",
+      "text": "Task 1",
+      "completed": false,
+      "extension": ".jpeg"
+    },
+    {
+      "id": "1754068860227",
+      "text": "Task 2",
+      "completed": false,
+      "extension": ".png"
+    },
+    {
+      "id": "1754068881719",
+      "text": "Task 3",
+      "completed": false,
+      "extension": ".jpeg"
+    }
+  ],
+  "Newuser123@gmail.com": [
+    {
+      "id": "1754069297400",
+      "text": "Task one",
+      "completed": false,
+      "extension": ".jpeg"
+    },
+    {
+      "id": "1754069317749",
+      "text": "Task two",
+      "completed": false,
+      "extension": ".png"
+    },
+    {
+      "id": "1754069336144",
+      "text": "Task three",
+      "completed": false,
+      "extension": ".jpeg"
+    }
+  ]
+}

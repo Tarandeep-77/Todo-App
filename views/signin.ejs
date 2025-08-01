@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link rel="stylesheet" href="./css/signin.css">
+</head>
+
+<body>
+    <div class="container">
+        <form id="signin-form" action="/signin" method="POST">
+            <h2 id="signin-heading">Signin Form</h2>
+
+            <div id="details">
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" placeholder="Enter your email... ">
+                <br>
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" placeholder="Enter your password... ">
+                <br>
+
+                <p>New user?
+                    <a href="/signup">Signup</a>
+                </p>
+            </div>
+
+            <button id="signin-btn">Sign in</button>
+        </form>
+    </div>
+    <script src="./js/signin.js"></script>
+</body>
+
+</html>
+
+</html>
